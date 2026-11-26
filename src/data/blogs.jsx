@@ -15708,6 +15708,250 @@ Visit Malani Marbles and see various marble collections and take professional ad
       </div>
     ),
   },
+  {
+    id: 65,
+    title: "Why Is Imported Marble So Expensive? Duty, Shipping, Grades & How to Not Overpay",
+    slug: "why-is-imported-marble-so-expensive-duty-shipping-grades",
+    author: "Malani Marbles Pvt. Ltd.",
+    date: "November 2026",
+    category: "Imported Marble",
+    thumbnail: "/img/BlogImage/Malani Blog Imported Marbles.jpg.jpeg",
+    metaTitle: "Why Are Imported Marbles So Expensive? Duty & Shipping | Malani Marbles",
+    metaDescription: "Why are imported marbles so expensive? See how duty, shipping and grades set the imported marble price in India and how to avoid overpaying. Malani Marbles.",
+    canonical: "https://www.malanimarbles.com/blog/why-is-imported-marble-so-expensive-duty-shipping-grades",
+    
+    schema: {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BlogPosting",
+          "@id": "https://www.malanimarbles.com/blog/why-is-imported-marble-so-expensive-duty-shipping-grades#article",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://www.malanimarbles.com/blog/why-is-imported-marble-so-expensive-duty-shipping-grades"
+          },
+          "headline": "Why Is Imported Marble So Expensive? Duty, Shipping, Grades & How to Not Overpay",
+          "description": "Why are imported marbles so expensive? See how duty, shipping and grades set the imported marble price in India and how to avoid overpaying. Malani Marbles.",
+          "image": "https://www.malanimarbles.com/img/BlogImage/Malani Blog Imported Marbles.jpg.jpeg",
+          "author": {
+            "@type": "Organization",
+            "name": "Malani Marbles Pvt. Ltd."
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Malani Marbles",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://www.malanimarbles.com/logo.png" 
+            }
+          },
+          "datePublished": "2026-11-26",
+          "dateModified": "2026-11-26"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://www.malanimarbles.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blog",
+              "item": "https://www.malanimarbles.com/blog"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Why Is Imported Marble So Expensive?",
+              "item": "https://www.malanimarbles.com/blog/why-is-imported-marble-so-expensive-duty-shipping-grades"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Why are imported marbles so expensive?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Because the price includes quarrying and cutting abroad, customs duty, GST, shipping, handling, breakage and the dealer's costs. Rare varieties and higher grades cost more on top of that."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How much does imported marble cost in India per sq ft?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Entry-level beige starts around ₹200 to ₹400. Mid-range varieties like Carrara or Emperador run ₹400 to ₹900, and premium whites go from ₹900 up past ₹2,500. Rates shift, so get a current quote before you plan your budget."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is Italian marble better than Indian marble?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Not necessarily. Italian stone is prized for fine veining and deep colour. Indian marble costs less and works well when you're covering a large floor. Honestly, it depends on the look you're after and what you can spend."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How can I tell if marble is really Italian?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ask for the variety name, the quarry origin and the import documents. A trustworthy dealer will answer without hesitation."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does Italian marble import in India affect the price?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Duty, freight, insurance and exchange rates all add to the final cost, and they change over time."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I find reliable imported marble dealers in Delhi NCR?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Visit the showroom, see full slabs, compare itemised quotes and choose the dealer who explains your options honestly."
+              }
+            }
+          ]
+        }
+      ]
+    },
+
+    content: (
+      <div className="space-y-6 text-gray-700 leading-relaxed">
+        <p>
+          You walk into a showroom, point at a gorgeous slab, and the price makes you wince. Then someone shows you a similar-looking local stone at half the rate. So what exactly are you paying for with <Link to="https://www.malanimarbles.com/marble-collection/imported-marble" className="text-blue-500 hover:underline">imported marbles</Link>? Let's go through it properly, so you know where the money goes and how to keep more of it.
+        </p>
+
+        <h2 className="text-2xl font-semibold mt-6">It starts long before the stone reaches India</h2>
+        <p>
+          Imported marble is quarried, cut and polished abroad, usually in Italy, Turkey, Greece or Spain. Good quarries are limited, and the best blocks are picked first. By the time a slab is ready to ship, someone has already paid for the quarry work, the cutting, the first polish and the packing. That's the base price, and we haven't even left the factory yet.
+        </p>
+
+        <h2 className="text-2xl font-semibold mt-6">Customs duty and taxes</h2>
+        <p>
+          This is the part that surprises most people. When marble enters India, it carries customs duty plus GST on top of the purchase price. Together they can add a big chunk to the cost. Rates change from time to time, so ask your dealer what applies to your stone today instead of trusting a number from an old blog.
+        </p>
+        <p>
+          If you've been searching for the <Link to="https://www.malanimarbles.com/" className="text-blue-500 hover:underline">imported marble price in India</Link> and noticed wide gaps between sellers, this is one reason. Duties apply to every shipment, so the difference usually comes from grade, origin and how the dealer buys.
+        </p>
+
+        <h2 className="text-2xl font-semibold mt-6">Shipping, handling and breakage</h2>
+        <p>Marble is heavy and fragile, a bad combination. A single container holds only so many slabs, so freight per square foot is high. Then add:</p>
+        <ul className="list-disc ml-6 space-y-2">
+          <li>Port charges and clearing fees</li>
+          <li>Insurance against damage</li>
+          <li>Transport from the port to a warehouse</li>
+          <li>A few slabs that crack or chip on the way, no matter how well they're packed</li>
+        </ul>
+        <p>
+          Exchange rates play a part too. If the rupee weakens against the euro between ordering and payment, the landed cost goes up. Dealers who buy in bulk and hold stock can absorb some of this. Those who import to order can't.
+        </p>
+
+        <h2 className="text-2xl font-semibold mt-6">Grades: the quiet reason for big price gaps</h2>
+        <p>Two slabs can carry the same name and still cost very differently. The difference is grade.</p>
+        <p>
+          A top grade slab has even colour, clean veining and very little filler or resin. A lower grade may have patchy colour, visible repairs or more flaws. Thickness, finish and how the block was cut also change the price. And some varieties are simply rarer, like Statuario or Calacatta, so they cost more no matter what.
+        </p>
+        <p>One more thing to watch for. Some stone sold as "Italian" actually comes from elsewhere. Ask where the block was quarried.</p>
+
+        <h2 className="text-2xl font-semibold mt-6">Rough price ranges</h2>
+        <p>Here's a ballpark for imported marbles, per sq ft for the stone alone. These are indicative and move with variety, grade and stock.</p>
+        <div className="overflow-x-auto my-4">
+          <table className="min-w-full text-left border-collapse border border-gray-200">
+            <thead>
+              <tr className="bg-gray-100">
+                <th className="py-2 px-4 border-b font-semibold">Range</th>
+                <th className="py-2 px-4 border-b font-semibold">Examples</th>
+                <th className="py-2 px-4 border-b font-semibold">Approx. Price Per Sq. ft.</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td className="py-2 px-4 border-b">Entry</td>
+                <td className="py-2 px-4 border-b">Botticino, travertine-style beiges</td>
+                <td className="py-2 px-4 border-b">₹200 - 400</td>
+              </tr>
+              <tr>
+                <td className="py-2 px-4 border-b">Mid</td>
+                <td className="py-2 px-4 border-b">Carrara, Emperador, Perlato</td>
+                <td className="py-2 px-4 border-b">₹400 - 900</td>
+              </tr>
+              <tr>
+                <td className="py-2 px-4 border-b">Premium</td>
+                <td className="py-2 px-4 border-b">Stautario, Calacatta</td>
+                <td className="py-2 px-4 border-b">₹900 - 2500+</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Labour, polishing and wastage come on top of this, so keep a buffer.</p>
+
+        <h2 className="text-2xl font-semibold mt-6">How to avoid overpaying</h2>
+        <p>Paying less doesn't mean buying cheap. It means buying smart.</p>
+        <ul className="list-disc ml-6 space-y-2">
+          <li><strong>Compare like with like.</strong> Same variety, same grade, same thickness. A lower rate for a lower grade isn't a saving.</li>
+          <li><strong>Ask for the all-in price.</strong> Get the rate per sq ft with taxes, cutting and delivery spelled out. A "cheap" rate that adds charges later isn't cheap.</li>
+          <li><strong>Pick your own slabs.</strong> Go and see them. Check the veining in daylight and tag the exact pieces you want.</li>
+          <li><strong>Buy from stock if you can.</strong> Stock held in India has already cleared duty and freight, so there are fewer surprises than with a stone imported to order.</li>
+          <li><strong>Choose the right variety.</strong> If your budget is tight, a beige or a mid-range Carrara can look wonderful without the price of a rare white.</li>
+          <li><strong>Order everything at once.</strong> It protects you from colour mismatches, and bulk buying often brings a better rate.</li>
+          <li><strong>Ask about paperwork.</strong> A genuine dealer can show you where the stone came from and how it was imported.</li>
+        </ul>
+
+        <h2 className="text-2xl font-semibold mt-6">Italian marble import in India: what a dealer handles for you</h2>
+        <p>
+          Behind a single slab in a showroom there's a lot of work: choosing blocks at the source, arranging shipping, clearing customs, storing the slabs safely and cutting them to your size. <Link to="https://www.malanimarbles.com/marble-collection/italian-marble" className="text-blue-500 hover:underline">Italian marble import in India</Link> isn't something most homeowners can do themselves, which is why a good dealer's knowledge matters as much as the stone.
+        </p>
+
+        <h2 className="text-2xl font-semibold mt-6">Choosing among imported marble dealers in Delhi NCR</h2>
+        <p>
+          When you're comparing imported marble dealers in Delhi NCR, look past the rate card. See the full slabs. Ask about the origin and grade. Check whether the dealer holds stock or imports on order. Notice whether they explain things clearly or just push the most expensive piece.
+        </p>
+        <p>
+          At Malani Marbles, we'd rather you leave the showroom understanding what you're buying than rush into a decision. Walk through the slabs, compare options, and we'll help you find stone that fits both your space and your budget.
+        </p>
+
+        <h2 className="text-2xl font-semibold mt-6">Frequently Asked Questions</h2>
+        
+        <h3 className="text-xl font-semibold mt-4 mb-2">Why are imported marbles so expensive?</h3>
+        <p>Because the price includes quarrying and cutting abroad, customs duty, GST, shipping, handling, breakage and the dealer's costs. Rare varieties and higher grades cost more on top of that.</p>
+        
+        <h3 className="text-xl font-semibold mt-4 mb-2">How much does imported marble cost in India per sq ft?</h3>
+        <p>Entry-level beige starts around ₹200 to ₹400. Mid-range varieties like Carrara or Emperador run ₹400 to ₹900, and premium whites go from ₹900 up past ₹2,500. Rates shift, so get a current quote before you plan your budget.</p>
+        
+        <h3 className="text-xl font-semibold mt-4 mb-2">Is Italian marble better than Indian marble?</h3>
+        <p>Not necessarily. Italian stone is prized for fine veining and deep colour. Indian marble costs less and works well when you're covering a large floor. Honestly, it depends on the look you're after and what you can spend.</p>
+        
+        <h3 className="text-xl font-semibold mt-4 mb-2">How can I tell if marble is really Italian?</h3>
+        <p>Ask for the variety name, the quarry origin and the import documents. A trustworthy dealer will answer without hesitation.</p>
+        
+        <h3 className="text-xl font-semibold mt-4 mb-2">Does Italian marble import in India affect the price?</h3>
+        <p>Yes. Duty, freight, insurance and exchange rates all add to the final cost, and they change over time.</p>
+        
+        <h3 className="text-xl font-semibold mt-4 mb-2">How do I find reliable imported marble dealers in Delhi NCR?</h3>
+        <p>Visit the showroom, see full slabs, compare itemised quotes and choose the dealer who explains your options honestly.</p>
+
+        <h2 className="text-2xl font-semibold mt-6">Final thoughts</h2>
+        <p>
+          Imported marble isn't expensive without reason. Between duty, freight, grading and handling, a lot happens before a slab reaches your floor. Compare carefully, ask for the all-in price and see the stone yourself, and you'll pay for quality instead of confusion.
+        </p>
+        <p>
+          Want an honest quote? Visit <Link to="https://www.malanimarbles.com/" className="text-blue-500 hover:underline">Malani Marbles</Link> and let's look at the slabs together.
+        </p>
+      </div>
+    ),
+  },
 ];
 
 export default blogs
