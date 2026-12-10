@@ -15972,7 +15972,7 @@ Visit Malani Marbles and see various marble collections and take professional ad
           "@id": "https://www.malanimarbles.com/blog/botticino-vs-perlato-marble/#article",
           "headline": "Botticino vs Perlato Marble: Price, Look & Best Rooms for Each",
           "description": "Comparing Botticino and Perlato marble? See how they differ in price, look and durability, plus which rooms suit each stone best for your home or office.",
-          "image": "https://www.malanimarbles.com/images/botticino-vs-perlato-marble.jpg",
+          "image": "https://www.malanimarbles.com/img/BlogImage/Split%20Marble%20Slab%20Textures.png",
           "datePublished": "2026-12-10",
           "dateModified": "2026-12-10",
           "author": {
@@ -16061,16 +16061,14 @@ Visit Malani Marbles and see various marble collections and take professional ad
 
         <h2 className="text-2xl font-semibold mt-6">Botticino vs Perlato Marble: The Look and Feel</h2>
         <p>
-          <Link to="https://www.malanimarbles.com/marble-collection/italian-marble/bottichino-classico" className="text-blue-500 hover:underline">Botticino</Link> comes from the Brescia area in Lombardy, Italy. Its colour is a warm cream-beige. You will often see soft veins and tiny flecks running through the stone. These marks give it character. No two slabs look exactly alike.
+          Botticino comes from the Brescia area in Lombardy, Italy. Its colour is a warm cream-beige. You will often see soft veins and tiny flecks running through the stone. These marks give it character. No two slabs look exactly alike.
         </p>
         <p>
-          <Link to="https://www.malanimarbles.com/marble-collection/italian-marble/perlato-sicilia-italian-marbles" className="text-blue-500 hover:underline">Perlato</Link> is also Italian and also beige. It is usually sold as Perlato Sicilia or Perlato Svevo, named after places in Italy. Its tone is soft and even. The grain is fine, and the veining is much calmer than Botticino.
+          Perlato is also Italian and also beige. It is usually sold as Perlato Sicilia or Perlato Svevo, named after places in Italy. Its tone is soft and even. The grain is fine, and the veining is much calmer than Botticino.
         </p>
         <p>
           In short, pick Botticino for warmth and natural pattern. Pick Perlato for a clean, quiet surface.
         </p>
-
-        <img src="/img/BlogImage/Split Marble Slab Textures.png" alt="Botticino vs Perlato Marble Slabs" className="w-full h-auto rounded-xl shadow-md mt-6 mb-6" />
 
         <h2 className="text-2xl font-semibold mt-6">Which Marble Matches Your Interiors Better?</h2>
         <p>
@@ -16082,13 +16080,13 @@ Visit Malani Marbles and see various marble collections and take professional ad
 
         <h2 className="text-2xl font-semibold mt-6">Botticino Marble Price in India</h2>
         <p>
-          Price is where most buyers begin. The <Link to="https://www.malanimarbles.com/" className="text-blue-500 hover:underline">botticino marble price in India</Link> depends on the grade, finish, slab size and thickness. Larger slabs and thicker cuts usually cost more. Imported stone also moves with shipping costs and currency rates. So there is no single fixed rate. 
+          Price is where most buyers begin. The <Link to="https://www.malanimarbles.com/marble-collection/italian-marble/bottichino-classico" className="text-blue-500 hover:underline">botticino marble price in India</Link> depends on the grade, finish, slab size and thickness. Larger slabs and thicker cuts usually cost more. Imported stone also moves with shipping costs and currency rates. So there is no single fixed rate. 
           Always ask which exact slabs you will receive. Check the shade, veining and finish before you pay. A small sample may not show the full pattern of the stone, so ask to see a few slabs together.
         </p>
         
         <h2 className="text-2xl font-semibold mt-6">Perlato Marble Price per Sq Ft</h2>
         <p>
-          The <Link to="https://www.malanimarbles.com/" className="text-blue-500 hover:underline">perlato marble price per sq ft</Link> also changes with the variety. Perlato Sicilia and Perlato Svevo may be priced differently. A more even, premium grade often costs more. Cutting, polishing and transport add to the final bill.
+          The <Link to="https://www.malanimarbles.com/marble-collection/italian-marble/perlato-sicilia-italian-marbles" className="text-blue-500 hover:underline">perlato marble price per sq ft</Link> also changes with the variety. Perlato Sicilia and Perlato Svevo may be priced differently. A more even, premium grade often costs more. Cutting, polishing and transport add to the final bill.
           When you compare quotes, keep the thickness and finish the same. Otherwise the comparison is not fair. Also add some extra quantity for cutting and wastage. Most buyers forget this step, and it can change the final budget.
         </p>
 
