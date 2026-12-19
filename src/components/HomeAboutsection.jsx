@@ -24,7 +24,7 @@ export default function HomeAboutsection() {
               Our Legacy
             </h3> */}
             <p className=" text-gray-600 mb-6 leading-relaxed">
-              Malani Marbles Pvt. Ltd., the leading supplier of marble dedicated to delivering the best natural stone in the world to your projects. With over 28+ years of defining luxury marble, Malani is one of the top contenders for providing the best marble in India. In our passion to provide the best possible quality Malani Marbles0 has dedicated professionals around the world who source the best marble and granite from the best quarries.
+              Malani Marbles Pvt. Ltd., the leading supplier of marble dedicated to delivering the best natural stone in the world to your projects. With over 28+ years of defining luxury marble, Malani is one of the top contenders for providing the best marble in India. In our passion to provide the best possible quality Malani Marbles has dedicated professionals around the world who source the best marble and granite from the best quarries.
             </p>
             <p className="text-lg text-gray-600 mb-8 leading-relaxed">
               As a leading marble company, we are proud to offer a full range of rare imported premium slabs such as Statuario, Blue Roma, and world-class Indian granites to choose from. Our in-house finishing & logistics capabilities will provide a seamless process from selection to installation. Select Malani Marbles for the best material, expertise and value to elevate any space.
