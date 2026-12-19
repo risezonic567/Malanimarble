@@ -10,7 +10,7 @@ export default function Projects() {
               Featured Projects
             </h2>
             <p className="text-lg text-gray-600 max-w-6xl mx-auto">
-              Explore our portfolio of stunning marble installations that showcase the beauty and versatility of our premium collection. These projects, from grand commercial spaces to luxurious homes, are a testament to Malani Marbles' quality and craftsmanship. Let our completed work inspire the design of your next prestigious endeavor.
+              Explore our portfolio of stunning marble installations that showcase the beauty and versatility of our premium collection. These projects, from grand commercial spaces to luxurious homes, are a testament to Malani Marbles quality and craftsmanship. Let our completed work inspire the design of your next prestigious endeavor.
 
             </p>
           </div>
